@@ -19,7 +19,8 @@ export const FOOTAGE: Record<ChapterId, Clip[]> = {
     clip("pack-1", "RDNE Stock project", "https://www.pexels.com/video/a-man-putting-stuff-inside-the-box-7464095/"),
     clip("pack-2", "Tima Miroshnichenko", "https://www.pexels.com/video/sealing-cardboard-box-with-adhesive-tape-6169088/"),
   ],
-  paperwork: [clip("document", "Kampus Production", "https://www.pexels.com/video/person-putting-sticker-in-a-box-7855145/")],
+  // Drawn instead of filmed: components/journey/paperwork-film.tsx.
+  paperwork: [],
   air: [
     clip("load-2", "Artem Podrez", "https://www.pexels.com/video/man-loading-boxes-into-van-5043428/"),
     clip("air", "Dave Planes", "https://www.pexels.com/video/cargolux-boeing-747-flying-in-clear-sky-34923822/"),

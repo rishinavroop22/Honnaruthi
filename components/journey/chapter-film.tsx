@@ -6,6 +6,7 @@ import { Pause, Play } from "lucide-react";
 import type { ChapterId } from "@/lib/journey/chapters";
 import { FOOTAGE } from "@/lib/journey/footage";
 import { cn } from "@/lib/utils";
+import { PaperworkFilm } from "@/components/journey/paperwork-film";
 
 /**
  * Real footage for one Journey step. Its clips play silently one after another
@@ -15,7 +16,18 @@ import { cn } from "@/lib/utils";
  * Reduced motion: never starts by itself; a Play button starts it.
  * A pause button is always available (WCAG 2.2.2).
  */
-export function ChapterFilm({
+/** One Journey step's visual: real footage, or for Paperwork (hard to film) a drawn animation. */
+export function ChapterFilm(props: {
+  id: ChapterId;
+  mode?: "auto" | "hover";
+  label: string;
+  className?: string;
+}) {
+  if (props.id === "paperwork") return <PaperworkFilm mode={props.mode} label={props.label} className={props.className} />;
+  return <FootageFilm {...props} />;
+}
+
+function FootageFilm({
   id,
   mode = "auto",
   label,

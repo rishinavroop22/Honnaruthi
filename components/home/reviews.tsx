@@ -97,7 +97,7 @@ export function Reviews() {
 
         <p className="mx-auto mt-6 max-w-[1360px] px-5 font-mono text-[12px] text-stone/80 md:px-8">
           From Google reviews of International Courier and Cargo, Mysore.{" "}
-          <a href={ADDRESS.maps} target="_blank" rel="noopener noreferrer" className="text-teal underline-offset-4 hover:underline">
+          <a href={ADDRESS.maps} target="_blank" rel="noopener noreferrer" className="text-teal underline decoration-teal/50 underline-offset-4 hover:decoration-teal">
             See all reviews on Google
           </a>
         </p>

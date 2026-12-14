@@ -651,7 +651,9 @@ function World({ state, onFrame, lite, still }: Omit<SceneProps, "active">) {
     // Hand-off: the whole globe comes into frame, centred, before it travels into the logo.
     const centre = easeInOut(seg(fly, 0, 0.45));
     if (centre > 0) {
-      tmp.targetPos.lerp(tmp.w.set(0, 0.15, portrait ? 7.2 : 5.4), centre);
+      // Tall screens need the camera further back for the whole globe to fit the width.
+      const fit = Math.max(5.4, 4.1 * (size.height / size.width));
+      tmp.targetPos.lerp(tmp.w.set(0, 0.15, fit), centre);
       tmp.targetLook.lerp(tmp.w.set(0, 0, 0), centre);
     }
     const k = still ? 1 : 1 - Math.exp(-dt * (centre > 0 ? 9 : 5));

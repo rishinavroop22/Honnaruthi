@@ -140,6 +140,11 @@
   body {
     @apply bg-background text-foreground;
   }
+  /* A clear keyboard focus ring: 2px teal (6.6:1 on navy), set off from the element. */
+  :focus-visible {
+    outline: 2px solid var(--color-teal);
+    outline-offset: 3px;
+  }
   html {
     @apply font-sans;
   }

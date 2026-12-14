@@ -58,6 +58,7 @@ export function CargoOrbitHero() {
   const [ready, setReady] = useState(false);
   const readyRef = useRef(false);
   const flyingRef = useRef(false);
+  const closeInnerRef = useRef<HTMLDivElement>(null);
   const pinRef = useRef<HTMLDivElement>(null);
   const calloutRef = useRef<HTMLDivElement>(null);
   const calloutTextRef = useRef<HTMLSpanElement>(null);
@@ -150,6 +151,14 @@ export function CargoOrbitHero() {
     const fly = state.current.fly;
     logoRef.current ??= document.querySelector<HTMLElement>("[data-logo-mark]");
     const logo = logoRef.current;
+    // On tall screens the globe's path to the logo crosses the closing text: fade the text
+    // while the globe centres, so it flies over clear space.
+    const inner = closeInnerRef.current;
+    if (inner) {
+      const tall = window.innerHeight > window.innerWidth;
+      inner.style.opacity = tall && fly > 0 ? (1 - seg(fly, 0, 0.3)).toFixed(3) : "";
+    }
+
     // While the globe flies, the header bar clears so it can be seen landing.
     const flying = fly > 0.02;
     if (flying !== flyingRef.current) {
@@ -355,7 +364,7 @@ export function CargoOrbitHero() {
         data-beat="close"
         className="invisible absolute inset-x-0 top-0 z-20 mx-auto flex h-full max-w-[1360px] flex-col justify-start px-5 pt-28 opacity-0 md:justify-center md:px-8 md:pt-0"
       >
-        <div className="max-w-[30rem]">
+        <div ref={closeInnerRef} className="max-w-[30rem]">
           <p className="mb-4 font-mono text-[13px] text-teal">From Mysore to {COUNTRIES} countries</p>
           <h2 className="font-display text-[clamp(2.25rem,4.8vw,4.25rem)] leading-[0.98] font-medium tracking-[-0.02em]">
             Send home <em className="font-normal text-teal">what matters.</em>

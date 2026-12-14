@@ -10,6 +10,7 @@ import {
 } from "react";
 import { useSearchParams } from "next/navigation";
 import { AnimatePresence, MotionConfig, motion } from "motion/react";
+import { PlaneSend } from "@/components/quote/plane-send";
 import { ArrowLeft, ArrowRight, Check, Copy, Phone } from "lucide-react";
 import { CATEGORIES, PHONES, whatsappLink } from "@/lib/business";
 import { WhatsAppQuote } from "@/components/whatsapp";
@@ -646,7 +647,8 @@ function Sent({
   }, [headingRef]);
   return (
     <div className="rounded-[3px] border border-teal/30 bg-night-2 p-6 md:p-9">
-      <p className="font-mono text-[12px] text-teal">Opened in WhatsApp</p>
+      <PlaneSend />
+      <p className="mt-2 font-mono text-[12px] text-teal">Opened in WhatsApp</p>
       <h2
         ref={headingRef}
         tabIndex={-1}

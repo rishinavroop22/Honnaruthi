@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Ban, FileText, ShieldCheck } from "lucide-react";
+import { FileText, ShieldCheck } from "lucide-react";
 import { Band, CloseBand, CustomerQuote, PageIntro, TextLink } from "@/components/page-kit";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { CARRIERS, DOCUMENTS, GST, NAME, NOT_ALLOWED, PACKING } from "@/lib/business";
 import { review } from "@/lib/reviews";
+import { BannedList } from "@/components/banned-list";
 
 export const metadata: Metadata = {
   title: `Packing & compliance · ${NAME}`,
@@ -46,14 +47,7 @@ export default function PackingPage() {
         </Band>
 
         <Band id="not-allowed" label="Not allowed" title="What we can’t ship" intro="Batteries and magnets also rule out appliances that contain them.">
-          <ul className="grid gap-x-8 sm:grid-cols-2">
-            {NOT_ALLOWED.map((item) => (
-              <li key={item} className="flex items-center gap-4 border-b border-ivory/10 py-5">
-                <Ban aria-hidden className="size-5 shrink-0 text-teal" strokeWidth={1.5} />
-                <span className="font-display text-[1.5rem] leading-tight">{item}</span>
-              </li>
-            ))}
-          </ul>
+          <BannedList items={NOT_ALLOWED} />
           <div className="mt-6">
             <TextLink href="/what-we-ship">See what we can ship</TextLink>
           </div>

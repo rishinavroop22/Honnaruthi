@@ -21,7 +21,8 @@ export function PackedBox({ className }: { className?: string }) {
       mm.add("(prefers-reduced-motion: no-preference)", () => {
         gsap
           .timeline({
-            scrollTrigger: { trigger: root.current, start: "top 85%", end: "top 40%", scrub: 0.5 },
+            // Closes while the box crosses the middle of the screen, as the section is being read.
+            scrollTrigger: { trigger: root.current, start: "top 70%", end: "top 25%", scrub: 0.5 },
           })
           .from("[data-flap='l']", { rotation: -125, svgOrigin: "16 40", ease: "power2.inOut", duration: 1 }, 0)
           .from("[data-flap='r']", { rotation: 125, svgOrigin: "104 40", ease: "power2.inOut", duration: 1 }, 0.25)

@@ -70,7 +70,11 @@ export default function TrackPage() {
         <Band
           id="updates"
           label="From us"
-          title="Day-to-day updates"
+          title={
+            <>
+              <span className="whitespace-nowrap">Day-to-day</span> updates
+            </>
+          }
           intro="We keep you posted on where your parcel is, from pickup until it reaches the door abroad."
         >
           <div className="rounded-[3px] border border-teal/30 bg-night-2 p-7 md:p-9">
