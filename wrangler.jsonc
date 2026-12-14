@@ -1,12 +1,9 @@
-// Cloudflare Workers: serve the pre-built site in out/ (made by `npm run build`).
-// No server code runs; Cloudflare serves the files directly, and public/_headers applies.
+// Cloudflare Pages project "honnaruti" (https://honnaruti.pages.dev).
+// Deploy: npm run build && npx wrangler pages deploy
+// public/_headers is copied into out/ and applies to every response.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "honnaruthi",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./out",
-    "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
-  }
+  "name": "honnaruti",
+  "pages_build_output_dir": "./out",
+  "compatibility_date": "2026-12-01"
 }
