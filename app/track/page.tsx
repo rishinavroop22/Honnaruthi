@@ -4,6 +4,7 @@ import { Band, CloseBand, PageIntro } from "@/components/page-kit";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { WhatsAppQuote } from "@/components/whatsapp";
+import { TransitLine } from "@/components/transit-line";
 import { CARRIERS, NAME } from "@/lib/business";
 
 export const metadata: Metadata = {
@@ -63,6 +64,7 @@ export default function TrackPage() {
           <p className="mt-5 text-[14px] text-stone">
             These links open each carrier’s own tracking page.
           </p>
+          <TransitLine />
         </Band>
 
         <Band

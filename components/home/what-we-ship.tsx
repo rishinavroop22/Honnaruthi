@@ -2,10 +2,12 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { CategoryIcon } from "@/components/category-icon";
 import { CATEGORIES } from "@/lib/business";
+import { RevealItem, RevealList } from "@/components/reveal";
 
 /**
  * Homepage section 2: what Honnaruti ships, as the owner listed it.
- * A swipe rail on phones, an index grid from lg. Hover is colour only.
+ * A swipe rail on phones, an index grid from lg. Cards come in one after another;
+ * on hover the icon tilts and fills.
  */
 export function WhatWeShip() {
   return (
@@ -29,10 +31,10 @@ export function WhatWeShip() {
         </p>
       </div>
 
-      <ul className="mx-auto mt-14 flex max-w-[1360px] snap-x snap-mandatory scroll-px-5 gap-px overflow-x-auto px-5 [scrollbar-width:none] md:scroll-px-8 md:px-8 lg:grid lg:grid-cols-4 lg:overflow-visible [&::-webkit-scrollbar]:hidden">
+      <RevealList className="mx-auto mt-14 flex max-w-[1360px] snap-x snap-mandatory scroll-px-5 gap-px overflow-x-auto px-5 [scrollbar-width:none] md:scroll-px-8 md:px-8 lg:grid lg:grid-cols-4 lg:overflow-visible [&::-webkit-scrollbar]:hidden">
         {CATEGORIES.slice(0, 12).map((c, i) => {
           return (
-            <li
+            <RevealItem
               key={c.name}
               className="group relative flex w-[64%] shrink-0 snap-start flex-col justify-between gap-12 border border-ivory/10 bg-night-2 p-6 transition-colors duration-300 hover:border-teal/50 sm:w-[38%] md:p-7 lg:-mt-px lg:-ml-px lg:w-auto"
             >
@@ -41,7 +43,10 @@ export function WhatWeShip() {
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 <span className="flex size-11 items-center justify-center rounded-full border border-teal/30 text-teal transition-colors duration-300 group-hover:border-teal group-hover:bg-teal group-hover:text-night">
-                  <CategoryIcon name={c.name} className="size-[18px]" />
+                  <CategoryIcon
+                    name={c.name}
+                    className="size-[18px] transition-transform duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover:-rotate-12 group-hover:scale-110 motion-reduce:transition-none"
+                  />
                 </span>
               </div>
               <div>
@@ -52,10 +57,10 @@ export function WhatWeShip() {
                   {c.note ?? ""}
                 </p>
               </div>
-            </li>
+            </RevealItem>
           );
         })}
-      </ul>
+      </RevealList>
 
       <div className="mx-auto mt-10 flex max-w-[1360px] flex-wrap items-center justify-between gap-6 px-5 md:px-8">
         <Link

@@ -152,3 +152,23 @@ Each chapter: one `h2` (≤ 6 words), one sentence of body copy, one motion-grap
 - LCP < 2.5 s on a throttled mid-range phone; CLS < 0.05; INP < 200 ms.
 - No more than one WebGL context on any page; pause it when off-screen.
 - Animate `transform`, `opacity`, `clip-path` only.
+
+## Update 2026-12-15: added motion (owner approved 18 items)
+
+Site-wide
+- Page change: the logo's speed streaks sweep across (0.6 s) while the page fades in (`app/template.tsx`).
+- Header: fixed; navy backing after 80 px; hides reading down, returns on the way up; never hides while the hero is on screen or under reduced motion (`components/header-shell.tsx`).
+- Proof figures count up once to the exact confirmed figure; top rules draw in (`components/proof-row.tsx`). Screen readers always get the true figure.
+- Quote button: a paper plane leaves the icon on hover; press scales to 0.97 (`components/whatsapp.tsx`).
+- Homepage "What we ship" cards come in staggered; icons tilt on hover (`components/reveal.tsx`).
+- Inner-page titles rise line by line behind a mask (GSAP SplitText) with a teal rule drawn underneath, on in-site page changes only (`components/intro-reveal.tsx`).
+- Track page: dots run from Mysore to a pin abroad (`components/transit-line.tsx`).
+- How we pack: a line-drawn box closes its flaps and gets taped as you scroll (`components/home/packed-box.tsx`).
+
+Cargo Orbit hero (all off or still under reduced motion; lighter on phones)
+- Loader: the logo's streaks run until the globe's first frame.
+- Mysore pulse rings; planes leave fading trails; destination bursts and an "Opened in <country> · <real local time>" label; the lane callout shows the real local time.
+- Close: routes light up to all eight popular destinations; "From Mysore to 200+ countries".
+- Cursor tilt (desktop), sparse stars, an idle sway before scrolling.
+- NASA Black Marble city lights on the night side; procedural drifting clouds (NASA's cloud map is no longer published).
+- Hand-off: the pin lengthens to 300%; after the story (86%) the globe centres, then shrinks into the globe of the header logo, which swells as it lands.

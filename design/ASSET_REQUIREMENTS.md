@@ -104,3 +104,7 @@ Still open (from the brief): domain, IEC number, team size and milestones, photo
 ## Update, 14 Dec 2026 (later): open items closed
 
 WhatsApp quote number: 99800 16342 (Sunil Kumar T.). Testimonial screenshots, photo/video shoot, team size and milestones, and category detail pages: not required. Not-allowed list: complete. IEC: does not apply. Duties, taxes and claims: not shown on the site (discussed with customers directly). Google listing: https://maps.app.goo.gl/Rr4Mxi9V3hri7UCD8. Domain: not required for now. Colours: black and gold stay. The Pexels footage is now final, so its "Placeholder" label is gone.
+
+## Update 2026-12-15: night-lights texture
+
+`public/textures/earth-night-2k.webp` and `earth-night-1k.webp` are made from NASA Earth Observatory's "Earth at Night (Black Marble) 2012", `BlackMarble_2012_01deg.jpg` (3600×1800), downloaded from assets.science.nasa.gov with the owner's approval. Public domain; credit: NASA Earth Observatory/NOAA NGDC.

@@ -1,8 +1,9 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { ArrowRight, Phone, Star } from "lucide-react";
-import { LANGUAGES, PEOPLE, PICKUP, PROOF, SINCE } from "@/lib/business";
+import { LANGUAGES, PEOPLE, PICKUP } from "@/lib/business";
 import { WhatsAppQuote } from "@/components/whatsapp";
+import { IntroReveal } from "@/components/intro-reveal";
 import type { Review } from "@/lib/reviews";
 import { cn } from "@/lib/utils";
 
@@ -18,16 +19,22 @@ export function PageIntro({
   lead: ReactNode;
 }) {
   return (
-    <section className="mx-auto max-w-[1360px] px-5 pt-14 pb-16 md:px-8 md:pt-20 md:pb-24">
-      <p className="font-mono text-[13px] text-teal">{label}</p>
-      <div className="mt-5 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-        <h1 className="max-w-[14ch] font-display text-[clamp(2.75rem,6.4vw,5.5rem)] leading-[0.98] font-medium tracking-[-0.02em]">
-          {title}
-        </h1>
-        <p className="max-w-[44ch] text-lg leading-relaxed text-stone">
-          {lead}
-        </p>
-      </div>
+    <section className="mx-auto max-w-[1360px] px-5 pt-14 md:px-8 md:pt-20">
+      <IntroReveal className="relative pb-16 md:pb-24">
+        <p data-intro-fade className="font-mono text-[13px] text-teal">{label}</p>
+        <div className="mt-5 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <h1
+            data-intro-title
+            className="max-w-[14ch] font-display text-[clamp(2.75rem,6.4vw,5.5rem)] leading-[0.98] font-medium tracking-[-0.02em]"
+          >
+            {title}
+          </h1>
+          <p data-intro-fade className="max-w-[44ch] text-lg leading-relaxed text-stone">
+            {lead}
+          </p>
+        </div>
+        <span aria-hidden data-intro-rule className="absolute inset-x-0 bottom-0 h-px origin-left bg-teal/40" />
+      </IntroReveal>
     </section>
   );
 }
@@ -151,27 +158,7 @@ export function PhoneLinks({
   );
 }
 
-/** The two confirmed figures plus the year, in one row. */
-export function ProofRow({ className }: { className?: string }) {
-  return (
-    <dl className={cn("grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3", className)}>
-      {PROOF.map((p) => (
-        <div key={p.label} className="flex flex-col border-t border-teal/40 pt-4">
-          <dt className="order-2 mt-2 text-[15px] text-stone">{p.label}</dt>
-          <dd className="font-display text-[clamp(2.25rem,4vw,3.5rem)] leading-none font-medium text-ivory">
-            {p.value.replace("+", "")}
-            {p.value.endsWith("+") && <span className="ml-1 align-[0.35em] font-sans text-[0.5em] font-light text-teal">+</span>}
-          </dd>
-        </div>
-      ))}
-      <div className="col-span-2 border-t border-teal/40 pt-4 sm:col-span-1">
-        <dt className="sr-only">Since</dt>
-        <dd className="font-display text-[clamp(2.25rem,4vw,3.5rem)] leading-none font-medium text-teal italic">{SINCE}</dd>
-        <dd className="mt-2 text-[15px] text-stone">Serving customers since</dd>
-      </div>
-    </dl>
-  );
-}
+export { ProofRow } from "@/components/proof-row";
 
 /** Pickup areas and terms, from the brief. */
 export function PickupList({ className }: { className?: string }) {

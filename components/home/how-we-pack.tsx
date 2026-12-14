@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import { ChapterFilm } from "@/components/journey/chapter-film";
 import { INCLUDED, PACKING, SERVICES } from "@/lib/business";
+import { PackedBox } from "@/components/home/packed-box";
 
 /** Homepage: how we pack, and what comes with every shipment (owner's brief). */
 export function HowWePack() {
@@ -20,7 +21,10 @@ export function HowWePack() {
           />
         </div>
         <div className="lg:col-span-5 lg:col-start-8">
-          <p className="font-mono text-[13px] text-teal">How we pack</p>
+          <div className="flex items-end justify-between gap-6">
+            <p className="font-mono text-[13px] text-teal">How we pack</p>
+            <PackedBox className="w-20 shrink-0 md:w-24" />
+          </div>
           <h2
             id="pack-title"
             className="mt-5 font-display text-[clamp(2.25rem,4.4vw,3.75rem)] leading-[1] font-medium tracking-[-0.02em]"
