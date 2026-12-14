@@ -15,13 +15,13 @@ export function WhatWeShip() {
     >
       <div className="mx-auto flex max-w-[1360px] flex-col gap-6 px-5 md:flex-row md:items-end md:justify-between md:px-8">
         <div>
-          <p className="font-mono text-[13px] text-gold">What we ship</p>
+          <p className="font-mono text-[13px] text-teal">What we ship</p>
           <h2
             id="ship-title"
             className="mt-5 max-w-[18ch] font-display text-[clamp(2.25rem,4.8vw,4rem)] leading-[1] font-medium tracking-[-0.02em]"
           >
             From sweets and spices to{" "}
-            <em className="font-normal text-gold">brass idols.</em>
+            <em className="font-normal text-teal">brass idols.</em>
           </h2>
         </div>
         <p className="max-w-[40ch] text-lg leading-relaxed text-stone">
@@ -34,13 +34,13 @@ export function WhatWeShip() {
           return (
             <li
               key={c.name}
-              className="group relative flex w-[64%] shrink-0 snap-start flex-col justify-between gap-12 border border-ivory/10 bg-night-2 p-6 transition-colors duration-300 hover:border-gold/50 sm:w-[38%] md:p-7 lg:-mt-px lg:-ml-px lg:w-auto"
+              className="group relative flex w-[64%] shrink-0 snap-start flex-col justify-between gap-12 border border-ivory/10 bg-night-2 p-6 transition-colors duration-300 hover:border-teal/50 sm:w-[38%] md:p-7 lg:-mt-px lg:-ml-px lg:w-auto"
             >
               <div className="flex items-start justify-between">
                 <span className="font-mono text-[12px] text-stone">
                   {String(i + 1).padStart(2, "0")}
                 </span>
-                <span className="flex size-11 items-center justify-center rounded-full border border-gold/30 text-gold transition-colors duration-300 group-hover:border-gold group-hover:bg-gold group-hover:text-night">
+                <span className="flex size-11 items-center justify-center rounded-full border border-teal/30 text-teal transition-colors duration-300 group-hover:border-teal group-hover:bg-teal group-hover:text-night">
                   <CategoryIcon name={c.name} className="size-[18px]" />
                 </span>
               </div>
@@ -60,7 +60,7 @@ export function WhatWeShip() {
       <div className="mx-auto mt-10 flex max-w-[1360px] flex-wrap items-center justify-between gap-6 px-5 md:px-8">
         <Link
           href="/what-we-ship"
-          className="group inline-flex h-12 items-center gap-2 rounded-[2px] border border-ivory/25 px-6 font-medium transition-colors hover:border-gold hover:text-gold-light"
+          className="group inline-flex h-12 items-center gap-2 rounded-[2px] border border-ivory/25 px-6 font-medium transition-colors hover:border-teal hover:text-teal-light"
         >
           Search what you can send
           <ArrowRight

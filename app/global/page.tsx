@@ -27,7 +27,7 @@ export default function GlobalPage() {
           title={
             <>
               From Mysore to{" "}
-              <em className="font-normal text-gold">their door.</em>
+              <em className="font-normal text-teal">their door.</em>
             </>
           }
           lead={`We ship from India to ${COUNTRIES} countries, by air, to the recipient’s doorstep. Outbound only: we don’t bring parcels into India.`}
@@ -52,7 +52,7 @@ export default function GlobalPage() {
           <ul className="grid gap-4 sm:grid-cols-2">
             {SERVICES.map((sv) => (
               <li key={sv.name} className="rounded-[3px] border border-ivory/10 bg-night-2 p-7">
-                <p className="font-mono text-[13px] text-gold">{sv.name}</p>
+                <p className="font-mono text-[13px] text-teal">{sv.name}</p>
                 <p className="mt-3 font-display text-[clamp(1.75rem,3vw,2.25rem)] leading-tight">{sv.transit}</p>
               </li>
             ))}
@@ -72,7 +72,7 @@ export default function GlobalPage() {
           <div className="flex flex-col gap-12">
             {REGIONS.map((region) => (
               <div key={region}>
-                <h3 className="font-mono text-[13px] text-gold">{region}</h3>
+                <h3 className="font-mono text-[13px] text-teal">{region}</h3>
                 <ul className="mt-3 divide-y divide-ivory/10 border-y border-ivory/10">
                   {DELIVERIES.filter((d) => d.region === region).map((d) => (
                     <li
@@ -103,7 +103,7 @@ export default function GlobalPage() {
           title={
             <>
               Is your country{" "}
-              <em className="font-normal text-gold">covered?</em>
+              <em className="font-normal text-teal">covered?</em>
             </>
           }
           message="Hello Honnaruti, I'd like a free quote. My parcel is going to: "

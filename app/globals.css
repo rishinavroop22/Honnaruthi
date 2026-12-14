@@ -12,16 +12,16 @@
   --font-heading: var(--font-display);
   --font-display: var(--font-display);
 
-  /* Brand tokens (black & gold, owner request 2026-12-14): see design/DESIGN_SYSTEM.md for contrast */
-  --color-night: #0b0b0c; /* page background */
-  --color-night-2: #141416; /* raised surface */
-  --color-night-3: #1c1c1f; /* cards, hover */
-  --color-ivory: #f3eee4; /* text, 17:1 on night */
-  --color-gold: #c9a45c; /* accent, 8.4:1 on night */
-  --color-gold-light: #e2c98e; /* hover, highlights */
-  --color-gold-deep: #8c6d2f; /* hairlines and shadows only, never text */
-  --color-stone: #a39e93;
-  --color-danger: #e08a7a; /* form errors only; 7.6:1 on night-2 */
+  /* Brand tokens (navy, teal and white from the logo, owner request 2026-12-15): see design/DESIGN_SYSTEM.md for contrast */
+  --color-night: #102b46; /* page background */
+  --color-night-2: #163657; /* raised surface */
+  --color-night-3: #1c4066; /* cards, hover */
+  --color-ivory: #f5f8fb; /* text, 13.5:1 on night */
+  --color-teal: #22c3bb; /* accent, 6.6:1 on night; navy text on it 6.6:1 */
+  --color-teal-light: #7ee3dc; /* hover, highlights */
+  --color-teal-deep: #0f7f82; /* hairlines and shadows only, never text */
+  --color-stone: #a9b8ca; /* secondary text, 7.1:1 on night */
+  --color-danger: #f29a8a; /* form errors only; 5.8:1 on night-2 */
 
   --ease-out-brand: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-in-out-brand: cubic-bezier(0.65, 0, 0.35, 1);
@@ -65,24 +65,24 @@
 
 :root {
   color-scheme: dark;
-  --background: #0b0b0c;
-  --foreground: #f3eee4;
-  --card: #141416;
-  --card-foreground: #f3eee4;
-  --popover: #141416;
-  --popover-foreground: #f3eee4;
-  --primary: #c9a45c;
-  --primary-foreground: #0b0b0c;
+  --background: #102b46;
+  --foreground: #f5f8fb;
+  --card: #163657;
+  --card-foreground: #f5f8fb;
+  --popover: #163657;
+  --popover-foreground: #f5f8fb;
+  --primary: #22c3bb;
+  --primary-foreground: #102b46;
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
-  --muted-foreground: #a39e93;
+  --muted-foreground: #a9b8ca;
   --accent: oklch(0.97 0 0);
   --accent-foreground: oklch(0.205 0 0);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: rgb(243 238 228 / 0.1);
-  --input: rgb(243 238 228 / 0.18);
-  --ring: #c9a45c;
+  --border: rgb(245 248 251 / 0.1);
+  --input: rgb(245 248 251 / 0.18);
+  --ring: #22c3bb;
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);

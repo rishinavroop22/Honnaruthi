@@ -139,15 +139,15 @@ export function CargoOrbitHero() {
       {/* Labels that track 3D points */}
       <div aria-hidden className="pointer-events-none absolute inset-0 z-10">
         <div ref={pinRef} className="absolute left-0 top-0 opacity-0 will-change-transform">
-          <div className="-translate-x-1/2 -translate-y-full pb-2 text-center font-mono text-[11px] leading-tight text-gold">
+          <div className="-translate-x-1/2 -translate-y-full pb-2 text-center font-mono text-[11px] leading-tight text-teal">
             <div className="font-medium tracking-wide">{ORIGIN.name}</div>
             <div className="text-stone">{formatCoords(ORIGIN.lat, ORIGIN.lon)}</div>
           </div>
         </div>
         <div ref={calloutRef} className="absolute left-0 top-0 opacity-0 will-change-transform">
           <div className="relative ml-4 -mt-4 flex items-start">
-            <span className="absolute -left-4 top-4 h-px w-4 bg-gold" />
-            <div className="border border-gold/60 bg-night/85 px-3 py-2 font-mono text-[11px] leading-snug backdrop-blur-[2px]">
+            <span className="absolute -left-4 top-4 h-px w-4 bg-teal" />
+            <div className="border border-teal/60 bg-night/85 px-3 py-2 font-mono text-[11px] leading-snug backdrop-blur-[2px]">
               <span ref={calloutIndexRef} className="block text-stone" />
               <span ref={calloutTextRef} className="block whitespace-nowrap text-ivory" />
             </div>
@@ -163,7 +163,7 @@ export function CargoOrbitHero() {
         data-beat="intro"
         className="absolute inset-x-0 bottom-0 z-20 mx-auto max-w-[1360px] px-5 pb-14 md:px-8 md:pb-20"
       >
-        <p data-rise className="mb-6 font-mono text-[13px] text-gold">
+        <p data-rise className="mb-6 font-mono text-[13px] text-teal">
           International courier &amp; cargo · Mysore, since 2017
         </p>
         <h1
@@ -171,7 +171,7 @@ export function CargoOrbitHero() {
           className="font-display text-[clamp(3.25rem,8.6vw,8.5rem)] leading-[0.94] font-medium tracking-[-0.025em]"
         >
           <span data-wipe className="block">Packed in Mysore.</span>
-          <span data-wipe className="block font-normal text-gold italic">Opened anywhere.</span>
+          <span data-wipe className="block font-normal text-teal italic">Opened anywhere.</span>
         </h1>
         <div className="mt-8 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <p data-rise className="max-w-[44ch] text-[17px] leading-relaxed text-ivory/80 md:text-lg">
@@ -183,14 +183,14 @@ export function CargoOrbitHero() {
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center gap-2 rounded-[2px] bg-gold px-6 font-medium text-night transition-colors hover:bg-gold-light"
+              className="inline-flex h-12 items-center gap-2 rounded-[2px] bg-teal px-6 font-medium text-night transition-colors hover:bg-teal-light"
             >
               Get a quote <ArrowRight className="size-4" strokeWidth={1.75} />
               <span className="sr-only"> on WhatsApp</span>
             </a>
             <Link
               href="/what-we-ship"
-              className="inline-flex h-12 items-center gap-2 rounded-[2px] border border-ivory/25 px-6 font-medium text-ivory transition-colors hover:border-gold hover:text-gold-light"
+              className="inline-flex h-12 items-center gap-2 rounded-[2px] border border-ivory/25 px-6 font-medium text-ivory transition-colors hover:border-teal hover:text-teal-light"
             >
               What can I send?
             </Link>
@@ -203,7 +203,7 @@ export function CargoOrbitHero() {
         data-beat="lanes"
         className="invisible absolute inset-x-0 bottom-0 z-20 mx-auto max-w-[1360px] px-5 pb-14 opacity-0 md:px-8 md:pb-20"
       >
-        <p className="font-mono text-[13px] text-gold">Lanes out of Mysore</p>
+        <p className="font-mono text-[13px] text-teal">Lanes out of Mysore</p>
         <p className="mt-3 max-w-[30ch] font-display text-[clamp(1.875rem,3.8vw,3.25rem)] leading-[1.02] font-medium tracking-[-0.015em]">
           Every parcel starts at our door.
         </p>
@@ -216,7 +216,7 @@ export function CargoOrbitHero() {
       >
         <div className="max-w-[30rem]">
           <h2 className="font-display text-[clamp(2.25rem,4.8vw,4.25rem)] leading-[0.98] font-medium tracking-[-0.02em]">
-            Send home <em className="font-normal text-gold">what matters.</em>
+            Send home <em className="font-normal text-teal">what matters.</em>
           </h2>
           <p className="mt-5 max-w-[40ch] text-[17px] leading-relaxed text-ivory/80">
             Sweets, spices, idols, clothes, books and more, packed by hand and sent on from Mysore.
@@ -226,14 +226,14 @@ export function CargoOrbitHero() {
               href={whatsappLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center gap-2 rounded-[2px] bg-gold px-6 font-medium text-night transition-colors hover:bg-gold-light"
+              className="inline-flex h-12 items-center gap-2 rounded-[2px] bg-teal px-6 font-medium text-night transition-colors hover:bg-teal-light"
             >
               Get a quote <ArrowRight className="size-4" strokeWidth={1.75} />
               <span className="sr-only"> on WhatsApp</span>
             </a>
             <Link
               href="/journey"
-              className="inline-flex h-12 items-center gap-2 rounded-[2px] border border-ivory/25 px-6 font-medium text-ivory transition-colors hover:border-gold hover:text-gold-light"
+              className="inline-flex h-12 items-center gap-2 rounded-[2px] border border-ivory/25 px-6 font-medium text-ivory transition-colors hover:border-teal hover:text-teal-light"
             >
               See how it works
             </Link>

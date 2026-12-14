@@ -27,8 +27,8 @@ type SceneProps = {
   active: boolean;
 };
 
-// Black-and-gold direction (2026-12-14).
-const GOLD = new THREE.Color("#c9a45c");
+// Black-and-teal direction (2026-12-14).
+const TEAL = new THREE.Color("#22c3bb");
 const RING_SEGMENTS = 256;
 const ARC_SEGMENTS = 128;
 
@@ -81,7 +81,7 @@ function buildLane(origin: THREE.Vector3, dest: THREE.Vector3, radius: number): 
   }
   const ring = new THREE.Line(
     new THREE.BufferGeometry().setFromPoints(ringPts),
-    new THREE.LineBasicMaterial({ color: GOLD, transparent: true, opacity: 0, depthWrite: false }),
+    new THREE.LineBasicMaterial({ color: TEAL, transparent: true, opacity: 0, depthWrite: false }),
   );
 
   // Ground arc: the great-circle route from Mysore to the destination, lifted slightly.
@@ -96,7 +96,7 @@ function buildLane(origin: THREE.Vector3, dest: THREE.Vector3, radius: number): 
   }
   const arc = new THREE.Line(
     new THREE.BufferGeometry().setFromPoints(arcPts),
-    new THREE.LineBasicMaterial({ color: "#e2c98e", transparent: true, opacity: 0, depthWrite: false }),
+    new THREE.LineBasicMaterial({ color: "#7ee3dc", transparent: true, opacity: 0, depthWrite: false }),
   );
 
   return { ring, arc, at, tangent };
@@ -144,14 +144,14 @@ function buildGraticule() {
   geo.setAttribute("position", new THREE.Float32BufferAttribute(pts, 3));
   return new THREE.LineSegments(
     geo,
-    new THREE.LineBasicMaterial({ color: "#f3eee4", transparent: true, opacity: 0, depthWrite: false }),
+    new THREE.LineBasicMaterial({ color: "#f5f8fb", transparent: true, opacity: 0, depthWrite: false }),
   );
 }
 
 /** Outer rings and a polar axis, the armillary frame from the reference. */
 function buildArmillary() {
   const group = new THREE.Group();
-  const mat = new THREE.LineBasicMaterial({ color: "#e2c98e", transparent: true, opacity: 0, depthWrite: false });
+  const mat = new THREE.LineBasicMaterial({ color: "#7ee3dc", transparent: true, opacity: 0, depthWrite: false });
   const circle = (r: number) => {
     const pts: THREE.Vector3[] = [];
     for (let i = 0; i <= 160; i++) {
@@ -194,7 +194,7 @@ function createScratch() {
 }
 
 const atmosphereShader = {
-  uniforms: { uColor: { value: new THREE.Color("#c9a45c") }, uOpacity: { value: 0 } },
+  uniforms: { uColor: { value: new THREE.Color("#22c3bb") }, uOpacity: { value: 0 } },
   vertexShader: /* glsl */ `
     varying vec3 vNormal;
     void main() {
@@ -407,7 +407,7 @@ function World({ state, onFrame, lite, still }: Omit<SceneProps, "active">) {
             <meshStandardMaterial
               ref={earthMat}
               map={texture}
-              color="#b9b3a8"
+              color="#b7c5d6"
               roughness={1}
               metalness={0}
               transparent
@@ -419,7 +419,7 @@ function World({ state, onFrame, lite, still }: Omit<SceneProps, "active">) {
           {/* Mysore pin */}
           <mesh position={origin.clone().multiplyScalar(1.006)}>
             <sphereGeometry args={[0.0055, 16, 16]} />
-            <meshBasicMaterial ref={pinMat} color={GOLD} transparent opacity={0} />
+            <meshBasicMaterial ref={pinMat} color={TEAL} transparent opacity={0} />
           </mesh>
 
           {lanes.map((lane, i) => (
@@ -441,27 +441,27 @@ function World({ state, onFrame, lite, still }: Omit<SceneProps, "active">) {
 
           <instancedMesh ref={parcels} args={[undefined, undefined, parcelCount]} frustumCulled={false}>
             <boxGeometry args={[0.05, 0.036, 0.062]} />
-            <meshStandardMaterial color="#c9a45c" roughness={0.45} metalness={0.55} />
+            <meshStandardMaterial color="#22c3bb" roughness={0.45} metalness={0.55} />
           </instancedMesh>
           <instancedMesh ref={tape} args={[undefined, undefined, parcelCount]} frustumCulled={false}>
             <boxGeometry args={[0.0525, 0.008, 0.0645]} />
-            <meshStandardMaterial color="#141416" roughness={0.5} />
+            <meshStandardMaterial color="#163657" roughness={0.5} />
           </instancedMesh>
 
-          {/* Flights: simple stylised planes (ivory fuselage, gold wings and tail). */}
+          {/* Flights: simple stylised planes (white fuselage, teal wings and tail). */}
           <instancedMesh
             ref={planeBody}
             args={[planeGeo.body, undefined, LANES.length * PLANES_PER_LANE]}
             frustumCulled={false}
           >
-            <meshStandardMaterial color="#f3eee4" roughness={0.45} />
+            <meshStandardMaterial color="#f5f8fb" roughness={0.45} />
           </instancedMesh>
           <instancedMesh
             ref={planeWings}
             args={[planeGeo.wings, undefined, LANES.length * PLANES_PER_LANE]}
             frustumCulled={false}
           >
-            <meshStandardMaterial color="#c9a45c" roughness={0.4} metalness={0.6} />
+            <meshStandardMaterial color="#22c3bb" roughness={0.4} metalness={0.6} />
           </instancedMesh>
         </group>
       </group>

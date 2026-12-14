@@ -97,7 +97,7 @@ export function RouteMap() {
               x2={W}
               y1={y(0)}
               y2={y(0)}
-              stroke="var(--color-gold)"
+              stroke="var(--color-teal)"
               strokeOpacity="0.18"
               strokeDasharray="2 6"
             />
@@ -107,7 +107,7 @@ export function RouteMap() {
                 key={m.label}
                 d={arc(m.lat, m.lon)}
                 fill="none"
-                stroke="var(--color-gold)"
+                stroke="var(--color-teal)"
                 strokeWidth="1.5"
                 strokeLinecap="round"
                 initial={{ pathLength: 0, opacity: 0 }}
@@ -129,7 +129,7 @@ export function RouteMap() {
                   cx={x(m.lon)}
                   cy={y(m.lat)}
                   r="4"
-                  fill="var(--color-gold-light)"
+                  fill="var(--color-teal-light)"
                 />
                 <text
                   x={x(m.lon) + m.dx}
@@ -146,19 +146,19 @@ export function RouteMap() {
               cx={x(MYSORE.lon)}
               cy={y(MYSORE.lat)}
               r="16"
-              fill="var(--color-gold)"
+              fill="var(--color-teal)"
               fillOpacity="0.15"
             />
             <circle
               cx={x(MYSORE.lon)}
               cy={y(MYSORE.lat)}
               r="6"
-              fill="var(--color-gold)"
+              fill="var(--color-teal)"
             />
             <text
               x={x(MYSORE.lon) + 14}
               y={y(MYSORE.lat) + 26}
-              className="fill-gold font-display text-[22px] italic max-md:text-[28px]"
+              className="fill-teal font-display text-[22px] italic max-md:text-[28px]"
             >
               Mysore
             </text>

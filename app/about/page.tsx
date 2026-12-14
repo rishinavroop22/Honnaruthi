@@ -33,7 +33,7 @@ export default function AboutPage() {
           label="About"
           title={
             <>
-              A Mysore courier, <em className="font-normal text-gold">since {SINCE}.</em>
+              A Mysore courier, <em className="font-normal text-teal">since {SINCE}.</em>
             </>
           }
           lead="International shipping with a more personal touch: you hand over what you want to send, and we take care of everything in between."
@@ -63,7 +63,7 @@ export default function AboutPage() {
           <ul className="grid gap-4 sm:grid-cols-2">
             {FOUNDERS.map((f) => (
               <li key={f.name} className="rounded-[3px] border border-ivory/10 bg-night-2 p-7">
-                <p className="font-mono text-[12px] text-gold">{f.role}</p>
+                <p className="font-mono text-[12px] text-teal">{f.role}</p>
                 <p className="mt-3 font-display text-[1.75rem] leading-tight">{f.name}</p>
                 <p className="mt-2 text-[15px] text-stone">Formerly at Overnight Express Limited</p>
               </li>
@@ -75,7 +75,7 @@ export default function AboutPage() {
           <ul className="flex flex-col divide-y divide-ivory/10 border-y border-ivory/10">
             {KNOWN_FOR.map((k, i) => (
               <li key={k} className="flex items-baseline gap-5 py-5">
-                <span className="font-display text-xl text-gold italic">{String(i + 1).padStart(2, "0")}</span>
+                <span className="font-display text-xl text-teal italic">{String(i + 1).padStart(2, "0")}</span>
                 <span className="font-display text-[clamp(1.5rem,2.6vw,2rem)] leading-tight">{k}</span>
               </li>
             ))}
@@ -117,7 +117,7 @@ export default function AboutPage() {
         <CloseBand
           title={
             <>
-              Talk to <em className="font-normal text-gold">us.</em>
+              Talk to <em className="font-normal text-teal">us.</em>
             </>
           }
           cta="Contact details"

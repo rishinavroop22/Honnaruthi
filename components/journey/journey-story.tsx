@@ -236,9 +236,9 @@ export function JourneyStory() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.9, ease }}
                 >
-                  <p className="font-mono text-[13px] text-gold">How it works · {CHAPTERS.length} steps</p>
+                  <p className="font-mono text-[13px] text-teal">How it works · {CHAPTERS.length} steps</p>
                   <h1 className="mt-5 font-display text-[clamp(2.75rem,6.4vw,6rem)] leading-[0.95] font-medium tracking-[-0.025em]">
-                    Follow your <em className="font-normal text-gold">parcel.</em>
+                    Follow your <em className="font-normal text-teal">parcel.</em>
                   </h1>
                   <p className="mt-5 max-w-[42ch] text-[17px] leading-relaxed text-ivory/75 md:text-lg">
                     From the moment you book to the moment the box is opened abroad, this is what happens to it.
@@ -246,7 +246,7 @@ export function JourneyStory() {
                   <button
                     type="button"
                     onClick={() => goTo(1)}
-                    className="mt-8 inline-flex h-12 items-center gap-2 rounded-[2px] bg-gold px-6 font-medium text-night transition-colors hover:bg-gold-light"
+                    className="mt-8 inline-flex h-12 items-center gap-2 rounded-[2px] bg-teal px-6 font-medium text-night transition-colors hover:bg-teal-light"
                   >
                     Begin the journey <ArrowRight className="size-4" strokeWidth={1.75} />
                   </button>
@@ -256,7 +256,7 @@ export function JourneyStory() {
                     {INTRO_STILLS.map((still, i) => (
                       <motion.div
                         key={still.src}
-                        className={cn("relative overflow-hidden rounded-[3px] ring-1 ring-gold/25", i === 1 ? "mt-0" : "mt-[12%] mb-[-12%]")}
+                        className={cn("relative overflow-hidden rounded-[3px] ring-1 ring-teal/25", i === 1 ? "mt-0" : "mt-[12%] mb-[-12%]")}
                         initial={{ opacity: 0, y: 24 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.9, ease, delay: 0.15 + i * 0.12 }}
@@ -299,7 +299,7 @@ export function JourneyStory() {
                       transition={{ duration: 0.8, ease, delay: 0.1 }}
                     >
                       <p className="flex items-baseline gap-4">
-                        <span className="font-display text-4xl leading-none text-gold italic md:text-5xl">{pad(i + 1)}</span>
+                        <span className="font-display text-4xl leading-none text-teal italic md:text-5xl">{pad(i + 1)}</span>
                         <span className="font-mono text-[13px] text-stone">{chapter.label}</span>
                       </p>
                       <h2 className="mt-4 font-display text-[clamp(1.875rem,4vw,3.5rem)] leading-[1.02] font-medium tracking-[-0.02em] md:mt-6">
@@ -326,7 +326,7 @@ export function JourneyStory() {
             <p aria-live="polite" className="w-24 shrink-0 font-mono text-[12px] text-stone md:w-40">
               {current ? (
                 <>
-                  <span className="text-gold">{pad(index)}</span> / {pad(CHAPTERS.length)}
+                  <span className="text-teal">{pad(index)}</span> / {pad(CHAPTERS.length)}
                   <span className="hidden md:inline"> · {current.label}</span>
                 </>
               ) : (
@@ -346,7 +346,7 @@ export function JourneyStory() {
                     <span className="relative h-0.5 w-full overflow-hidden bg-ivory/15">
                       <span
                         className={cn(
-                          "absolute inset-0 origin-left bg-gold transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none",
+                          "absolute inset-0 origin-left bg-teal transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none",
                           i + 1 <= index ? "scale-x-100" : "scale-x-0",
                         )}
                       />
@@ -361,7 +361,7 @@ export function JourneyStory() {
                 onClick={() => goTo(index - 1)}
                 disabled={index === 0}
                 aria-label="Previous step"
-                className="flex size-11 items-center justify-center rounded-full border border-ivory/20 text-ivory transition-colors hover:border-gold hover:text-gold disabled:opacity-30 disabled:hover:border-ivory/20 disabled:hover:text-ivory"
+                className="flex size-11 items-center justify-center rounded-full border border-ivory/20 text-ivory transition-colors hover:border-teal hover:text-teal disabled:opacity-30 disabled:hover:border-ivory/20 disabled:hover:text-ivory"
               >
                 <ArrowLeft className="size-4" strokeWidth={1.75} />
               </button>
@@ -370,7 +370,7 @@ export function JourneyStory() {
                 onClick={() => goTo(index + 1)}
                 disabled={index === N - 1}
                 aria-label="Next step"
-                className="flex size-11 items-center justify-center rounded-full border border-gold/70 text-gold transition-colors hover:bg-gold hover:text-night disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-gold"
+                className="flex size-11 items-center justify-center rounded-full border border-teal/70 text-teal transition-colors hover:bg-teal hover:text-night disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-teal"
               >
                 <ArrowRight className="size-4" strokeWidth={1.75} />
               </button>

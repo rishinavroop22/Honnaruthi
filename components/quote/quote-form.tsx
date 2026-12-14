@@ -228,7 +228,7 @@ function Form({ initial }: { initial: Data }) {
               >
                 <span
                   className={cn(
-                    "block h-full origin-left bg-gold transition-transform duration-500 motion-reduce:transition-none",
+                    "block h-full origin-left bg-teal transition-transform duration-500 motion-reduce:transition-none",
                     i <= step ? "scale-x-100" : "scale-x-0",
                   )}
                 />
@@ -379,7 +379,7 @@ function Form({ initial }: { initial: Data }) {
                       type="checkbox"
                       checked={d.whatsapp}
                       onChange={(e) => set("whatsapp", e.target.checked)}
-                      className="size-5 accent-gold"
+                      className="size-5 accent-teal"
                     />
                     You can reply on WhatsApp on this number
                   </label>
@@ -431,7 +431,7 @@ function Form({ initial }: { initial: Data }) {
                         <button
                           type="button"
                           onClick={() => go(s as number)}
-                          className="text-[14px] text-gold underline-offset-4 hover:underline"
+                          className="text-[14px] text-teal underline-offset-4 hover:underline"
                         >
                           Edit<span className="sr-only"> {k}</span>
                         </button>
@@ -469,7 +469,7 @@ function Form({ initial }: { initial: Data }) {
           )}
           <button
             type="submit"
-            className="group inline-flex h-12 items-center gap-2 rounded-[2px] bg-gold px-7 font-medium text-night transition-colors hover:bg-gold-light"
+            className="group inline-flex h-12 items-center gap-2 rounded-[2px] bg-teal px-7 font-medium text-night transition-colors hover:bg-teal-light"
           >
             {step < STEPS.length - 1 ? "Continue" : "Send on WhatsApp"}
             <ArrowRight
@@ -526,7 +526,7 @@ function Input({
     .filter(Boolean)
     .join(" ");
   const cls = cn(
-    "w-full rounded-[2px] border bg-night px-4 text-[16px] text-ivory transition-colors outline-none placeholder:text-stone/60 focus:border-gold",
+    "w-full rounded-[2px] border bg-night px-4 text-[16px] text-ivory transition-colors outline-none placeholder:text-stone/60 focus:border-teal",
     e ? "border-danger" : "border-ivory/20 hover:border-ivory/40",
   );
   return (
@@ -616,8 +616,8 @@ function Categories({ d, set, err }: { d: Data; set: SetFn; err?: string }) {
               className={cn(
                 "inline-flex h-10 items-center gap-1.5 rounded-full border px-4 text-[14px] transition-colors",
                 on
-                  ? "border-gold bg-gold text-night"
-                  : "border-ivory/20 text-ivory/85 hover:border-gold/60",
+                  ? "border-teal bg-teal text-night"
+                  : "border-ivory/20 text-ivory/85 hover:border-teal/60",
               )}
             >
               {on && <Check aria-hidden className="size-3.5" strokeWidth={2} />}
@@ -645,8 +645,8 @@ function Sent({
     headingRef.current?.focus();
   }, [headingRef]);
   return (
-    <div className="rounded-[3px] border border-gold/30 bg-night-2 p-6 md:p-9">
-      <p className="font-mono text-[12px] text-gold">Opened in WhatsApp</p>
+    <div className="rounded-[3px] border border-teal/30 bg-night-2 p-6 md:p-9">
+      <p className="font-mono text-[12px] text-teal">Opened in WhatsApp</p>
       <h2
         ref={headingRef}
         tabIndex={-1}
@@ -670,7 +670,7 @@ function Sent({
               ?.writeText(summary(d))
               .then(() => setCopied(true));
           }}
-          className="inline-flex h-12 items-center gap-2 rounded-[2px] border border-ivory/25 px-6 font-medium text-ivory transition-colors hover:border-gold hover:text-gold-light"
+          className="inline-flex h-12 items-center gap-2 rounded-[2px] border border-ivory/25 px-6 font-medium text-ivory transition-colors hover:border-teal hover:text-teal-light"
         >
           {copied ? (
             <Check className="size-4" strokeWidth={2} />
@@ -683,9 +683,9 @@ function Sent({
           <a
             key={p.href}
             href={p.href}
-            className="inline-flex items-center gap-2 font-mono text-[15px] text-ivory hover:text-gold"
+            className="inline-flex items-center gap-2 font-mono text-[15px] text-ivory hover:text-teal"
           >
-            <Phone aria-hidden className="size-4 text-gold" strokeWidth={1.5} />
+            <Phone aria-hidden className="size-4 text-teal" strokeWidth={1.5} />
             {p.display}
           </a>
         ))}

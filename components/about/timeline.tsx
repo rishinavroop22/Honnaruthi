@@ -15,7 +15,7 @@ export type Milestone = {
   pending?: boolean;
 };
 
-/** A vertical timeline whose gold line draws as you scroll. Under reduced motion the line is simply full. */
+/** A vertical timeline whose teal line draws as you scroll. Under reduced motion the line is simply full. */
 export function Timeline({ items }: { items: Milestone[] }) {
   const root = useRef<HTMLOListElement>(null);
   const line = useRef<HTMLSpanElement>(null);
@@ -53,7 +53,7 @@ export function Timeline({ items }: { items: Milestone[] }) {
       <span
         ref={line}
         aria-hidden
-        className="absolute top-2 bottom-2 left-[7px] w-px origin-top bg-gold"
+        className="absolute top-2 bottom-2 left-[7px] w-px origin-top bg-teal"
       />
       {items.map((m) => (
         <li key={m.year + m.title} className="relative pb-14 pl-12 last:pb-0">
@@ -61,10 +61,10 @@ export function Timeline({ items }: { items: Milestone[] }) {
             aria-hidden
             className={cn(
               "absolute top-1.5 left-0 size-[15px] rounded-full border bg-night",
-              m.pending ? "border-dashed border-gold/60" : "border-gold",
+              m.pending ? "border-dashed border-teal/60" : "border-teal",
             )}
           />
-          <p className="font-display text-[2.25rem] leading-none text-gold italic">
+          <p className="font-display text-[2.25rem] leading-none text-teal italic">
             {m.year}
           </p>
           <h3 className="mt-3 font-display text-[1.625rem] leading-tight font-medium">
@@ -77,7 +77,7 @@ export function Timeline({ items }: { items: Milestone[] }) {
             )}
           >
             {m.pending && (
-              <span className="font-mono text-[12px] text-gold">
+              <span className="font-mono text-[12px] text-teal">
                 To confirm ·{" "}
               </span>
             )}

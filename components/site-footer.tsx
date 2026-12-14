@@ -12,9 +12,9 @@ export function SiteFooter({ cta = true }: { cta?: boolean }) {
       {cta && (
         <div className="mx-auto grid max-w-[1360px] gap-10 px-5 py-24 md:px-8 md:py-32 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
-            <p className="font-mono text-[13px] text-gold">Mysore · since {SINCE}</p>
+            <p className="font-mono text-[13px] text-teal">Mysore · since {SINCE}</p>
             <h2 className="mt-5 max-w-[15ch] font-display text-[clamp(2.5rem,6vw,5.25rem)] leading-[0.98] font-medium tracking-[-0.02em]">
-              Something to send <em className="font-normal text-gold">home?</em>
+              Something to send <em className="font-normal text-teal">home?</em>
             </h2>
             <p className="mt-6 max-w-[44ch] text-[16px] leading-relaxed text-ivory/70">
               No price lists: rates depend on weight and destination, so tell us what you’re sending and we’ll quote it for free.
@@ -22,7 +22,7 @@ export function SiteFooter({ cta = true }: { cta?: boolean }) {
           </div>
           <div className="flex flex-col gap-6 lg:col-span-5 lg:items-end">
             <WhatsAppQuote className="h-13 px-7" />
-            <Link href="/quote" className="text-[15px] text-ivory/70 underline-offset-4 transition-colors hover:text-gold hover:underline">
+            <Link href="/quote" className="text-[15px] text-ivory/70 underline-offset-4 transition-colors hover:text-teal hover:underline">
               Or fill in the quote form
             </Link>
             <div className="flex flex-col gap-2 lg:items-end">
@@ -32,9 +32,9 @@ export function SiteFooter({ cta = true }: { cta?: boolean }) {
                   <a
                     key={p.href}
                     href={p.href}
-                    className="inline-flex items-center gap-2.5 font-mono text-[17px] text-ivory transition-colors hover:text-gold"
+                    className="inline-flex items-center gap-2.5 font-mono text-[17px] text-ivory transition-colors hover:text-teal"
                   >
-                    <Phone aria-hidden className="size-4 text-gold" strokeWidth={1.5} />
+                    <Phone aria-hidden className="size-4 text-teal" strokeWidth={1.5} />
                     {p.display}
                     <span className="font-sans text-[13px] text-stone">{person.name}</span>
                   </a>
@@ -70,7 +70,7 @@ export function SiteFooter({ cta = true }: { cta?: boolean }) {
                 { label: "Quote form", href: "/quote" },
               ].map((n) => (
                 <li key={n.href}>
-                  <Link href={n.href} className="text-ivory/70 transition-colors hover:text-gold">
+                  <Link href={n.href} className="text-ivory/70 transition-colors hover:text-teal">
                     {n.label}
                   </Link>
                 </li>
@@ -78,12 +78,12 @@ export function SiteFooter({ cta = true }: { cta?: boolean }) {
             </ul>
           </nav>
           <address className="flex flex-col gap-4 text-[15px] not-italic md:col-span-4">
-            <a href={ADDRESS.maps} target="_blank" rel="noopener noreferrer" className="flex gap-2.5 text-ivory/80 transition-colors hover:text-gold">
-              <MapPin aria-hidden className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.5} />
+            <a href={ADDRESS.maps} target="_blank" rel="noopener noreferrer" className="flex gap-2.5 text-ivory/80 transition-colors hover:text-teal">
+              <MapPin aria-hidden className="mt-0.5 size-4 shrink-0 text-teal" strokeWidth={1.5} />
               <span>{ADDRESS.oneLine}</span>
             </a>
-            <a href={`mailto:${EMAIL}`} className="flex gap-2.5 break-all text-ivory/80 transition-colors hover:text-gold">
-              <Mail aria-hidden className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.5} />
+            <a href={`mailto:${EMAIL}`} className="flex gap-2.5 break-all text-ivory/80 transition-colors hover:text-teal">
+              <Mail aria-hidden className="mt-0.5 size-4 shrink-0 text-teal" strokeWidth={1.5} />
               {EMAIL}
             </a>
             <p className="text-stone">

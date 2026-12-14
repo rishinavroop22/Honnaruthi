@@ -6,7 +6,7 @@ import { SITE_URL } from "@/lib/site";
 import { SmoothScroll } from "@/components/smooth-scroll";
 import "./globals.css";
 
-// Display face: a high-contrast Didone for the black-and-gold direction. The optical-size
+// Display face: a high-contrast Didone for the navy-and-teal direction. The optical-size
 // axis keeps hairlines intact at headline sizes.
 const bodoni = Bodoni_Moda({
   variable: "--font-display",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   formatDetection: { telephone: false },
 };
 
-export const viewport: Viewport = { themeColor: "#0b0b0c", colorScheme: "dark" };
+export const viewport: Viewport = { themeColor: "#102b46", colorScheme: "dark" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

@@ -64,7 +64,7 @@ export function Catalogue() {
               onChange={(e) => update({ q: e.target.value })}
               placeholder="Try “saree”, “masala” or “mixer”"
               autoComplete="off"
-              className="h-12 w-full rounded-[2px] border border-ivory/20 bg-night-2 pr-11 pl-11 text-[16px] text-ivory outline-none transition-colors placeholder:text-stone hover:border-ivory/40 focus:border-gold [&::-webkit-search-cancel-button]:hidden"
+              className="h-12 w-full rounded-[2px] border border-ivory/20 bg-night-2 pr-11 pl-11 text-[16px] text-ivory outline-none transition-colors placeholder:text-stone hover:border-ivory/40 focus:border-teal [&::-webkit-search-cancel-button]:hidden"
             />
             {q && (
               <button
@@ -94,8 +94,8 @@ export function Catalogue() {
                   className={cn(
                     "h-10 shrink-0 rounded-full border px-4 text-[14px] transition-colors",
                     on
-                      ? "border-gold bg-gold text-night"
-                      : "border-ivory/20 text-ivory/85 hover:border-gold/60",
+                      ? "border-teal bg-teal text-night"
+                      : "border-ivory/20 text-ivory/85 hover:border-teal/60",
                   )}
                 >
                   {g ?? "All"}
@@ -124,13 +124,13 @@ export function Catalogue() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.97 }}
                 transition={{ duration: 0.35, ease }}
-                className="group flex flex-col rounded-[3px] border border-ivory/10 bg-night-2 p-5 transition-colors duration-300 hover:border-gold/50 md:p-7"
+                className="group flex flex-col rounded-[3px] border border-ivory/10 bg-night-2 p-5 transition-colors duration-300 hover:border-teal/50 md:p-7"
               >
                 <div className="flex items-start justify-between gap-3">
                   <span className="font-mono text-[11px] text-stone md:text-[12px]">
                     {c.group}
                   </span>
-                  <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-gold/30 text-gold transition-colors duration-300 group-hover:border-gold group-hover:bg-gold group-hover:text-night md:size-11">
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-teal/30 text-teal transition-colors duration-300 group-hover:border-teal group-hover:bg-teal group-hover:text-night md:size-11">
                     <CategoryIcon name={c.name} className="size-[17px]" />
                   </span>
                 </div>
@@ -144,7 +144,7 @@ export function Catalogue() {
                   href={whatsappLink(`Hello Honnaruti, I'd like a free quote for sending ${c.name.toLowerCase()} abroad.`)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-6 inline-flex items-center gap-1.5 text-[14px] font-medium text-gold transition-colors hover:text-gold-light"
+                  className="mt-6 inline-flex items-center gap-1.5 text-[14px] font-medium text-teal transition-colors hover:text-teal-light"
                 >
                   Free quote<span className="sr-only"> for {c.name} on WhatsApp</span>
                   <ArrowRight
@@ -159,7 +159,7 @@ export function Catalogue() {
         </motion.ul>
 
         {results.length === 0 && (
-          <div className="mt-2 rounded-[3px] border border-gold/30 bg-night-2 p-7 md:p-9">
+          <div className="mt-2 rounded-[3px] border border-teal/30 bg-night-2 p-7 md:p-9">
             <h2 className="font-display text-[1.75rem] leading-tight font-medium">
               Not on the list?
             </h2>
@@ -173,11 +173,11 @@ export function Catalogue() {
                 <a
                   key={p.href}
                   href={p.href}
-                  className="inline-flex items-center gap-2 font-mono text-[16px] hover:text-gold"
+                  className="inline-flex items-center gap-2 font-mono text-[16px] hover:text-teal"
                 >
                   <Phone
                     aria-hidden
-                    className="size-4 text-gold"
+                    className="size-4 text-teal"
                     strokeWidth={1.5}
                   />
                   {p.display}

@@ -19,7 +19,7 @@ export function PageIntro({
 }) {
   return (
     <section className="mx-auto max-w-[1360px] px-5 pt-14 pb-16 md:px-8 md:pt-20 md:pb-24">
-      <p className="font-mono text-[13px] text-gold">{label}</p>
+      <p className="font-mono text-[13px] text-teal">{label}</p>
       <div className="mt-5 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
         <h1 className="max-w-[14ch] font-display text-[clamp(2.75rem,6.4vw,5.5rem)] leading-[0.98] font-medium tracking-[-0.02em]">
           {title}
@@ -50,7 +50,7 @@ export function Band({
     <section aria-labelledby={id} className="border-t border-ivory/10">
       <div className="mx-auto grid max-w-[1360px] gap-10 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <p className="font-mono text-[13px] text-gold">{label}</p>
+          <p className="font-mono text-[13px] text-teal">{label}</p>
           <h2
             id={id}
             className="mt-4 font-display text-[clamp(2rem,3.6vw,3rem)] leading-[1.04] font-medium tracking-[-0.02em]"
@@ -79,7 +79,7 @@ export function Stars({ n }: { n: number }) {
           strokeWidth={1.5}
           className={cn(
             "size-3.5",
-            i < n ? "fill-gold text-gold" : "fill-transparent text-ivory/25",
+            i < n ? "fill-teal text-teal" : "fill-transparent text-ivory/25",
           )}
         />
       ))}
@@ -132,13 +132,13 @@ export function PhoneLinks({
             <a
               href={p.href}
               className={cn(
-                "inline-flex flex-wrap items-baseline gap-x-2.5 font-mono transition-colors hover:text-gold",
+                "inline-flex flex-wrap items-baseline gap-x-2.5 font-mono transition-colors hover:text-teal",
                 size === "lg" ? "text-[clamp(1.375rem,2.6vw,1.875rem)]" : "text-[17px]",
               )}
             >
               <Phone
                 aria-hidden
-                className={cn("self-center text-gold", size === "lg" ? "size-5" : "size-4")}
+                className={cn("self-center text-teal", size === "lg" ? "size-5" : "size-4")}
                 strokeWidth={1.5}
               />
               {p.display}
@@ -156,17 +156,17 @@ export function ProofRow({ className }: { className?: string }) {
   return (
     <dl className={cn("grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3", className)}>
       {PROOF.map((p) => (
-        <div key={p.label} className="flex flex-col border-t border-gold/40 pt-4">
+        <div key={p.label} className="flex flex-col border-t border-teal/40 pt-4">
           <dt className="order-2 mt-2 text-[15px] text-stone">{p.label}</dt>
           <dd className="font-display text-[clamp(2.25rem,4vw,3.5rem)] leading-none font-medium text-ivory">
             {p.value.replace("+", "")}
-            {p.value.endsWith("+") && <span className="ml-1 align-[0.35em] font-sans text-[0.5em] font-light text-gold">+</span>}
+            {p.value.endsWith("+") && <span className="ml-1 align-[0.35em] font-sans text-[0.5em] font-light text-teal">+</span>}
           </dd>
         </div>
       ))}
-      <div className="col-span-2 border-t border-gold/40 pt-4 sm:col-span-1">
+      <div className="col-span-2 border-t border-teal/40 pt-4 sm:col-span-1">
         <dt className="sr-only">Since</dt>
-        <dd className="font-display text-[clamp(2.25rem,4vw,3.5rem)] leading-none font-medium text-gold italic">{SINCE}</dd>
+        <dd className="font-display text-[clamp(2.25rem,4vw,3.5rem)] leading-none font-medium text-teal italic">{SINCE}</dd>
         <dd className="mt-2 text-[15px] text-stone">Serving customers since</dd>
       </div>
     </dl>
@@ -180,14 +180,14 @@ export function PickupList({ className }: { className?: string }) {
       {PICKUP.map((p) => (
         <li key={p.city} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-4">
           <span className="font-display text-[1.5rem] leading-tight">{p.city}</span>
-          <span className={cn("text-[15px]", p.terms === "Free" ? "font-medium text-gold" : "text-stone")}>{p.terms}</span>
+          <span className={cn("text-[15px]", p.terms === "Free" ? "font-medium text-teal" : "text-stone")}>{p.terms}</span>
         </li>
       ))}
     </ul>
   );
 }
 
-export function GoldLink({
+export function AccentLink({
   href,
   children,
   className,
@@ -200,7 +200,7 @@ export function GoldLink({
     <Link
       href={href}
       className={cn(
-        "group inline-flex h-12 w-fit items-center gap-2 rounded-[2px] bg-gold px-6 font-medium text-night transition-colors hover:bg-gold-light",
+        "group inline-flex h-12 w-fit items-center gap-2 rounded-[2px] bg-teal px-6 font-medium text-night transition-colors hover:bg-teal-light",
         className,
       )}
     >
@@ -223,7 +223,7 @@ export function TextLink({
   return (
     <Link
       href={href}
-      className="group inline-flex items-center gap-1.5 font-medium text-gold transition-colors hover:text-gold-light"
+      className="group inline-flex items-center gap-1.5 font-medium text-teal transition-colors hover:text-teal-light"
     >
       {children}
       <ArrowRight
@@ -249,7 +249,7 @@ export function CloseBand({
 }) {
   return (
     <section className="mx-auto max-w-[1360px] px-5 pb-24 md:px-8 md:pb-32">
-      <div className="grid gap-8 rounded-[3px] border border-gold/30 bg-night-2 p-7 md:p-12 lg:grid-cols-12 lg:items-center">
+      <div className="grid gap-8 rounded-[3px] border border-teal/30 bg-night-2 p-7 md:p-12 lg:grid-cols-12 lg:items-center">
         <h2 className="font-display text-[clamp(2rem,4vw,3.25rem)] leading-[1.02] font-medium tracking-[-0.02em] lg:col-span-7">
           {title}
         </h2>

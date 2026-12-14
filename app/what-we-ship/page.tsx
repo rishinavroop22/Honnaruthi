@@ -21,10 +21,10 @@ export default function WhatWeShipPage() {
         <SiteHeader current="/what-we-ship" />
 
         <section className="mx-auto max-w-[1360px] px-5 pt-14 pb-12 md:px-8 md:pt-20 md:pb-16">
-          <p className="font-mono text-[13px] text-gold">What we ship</p>
+          <p className="font-mono text-[13px] text-teal">What we ship</p>
           <div className="mt-5 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <h1 className="max-w-[13ch] font-display text-[clamp(2.75rem,6.4vw,5.5rem)] leading-[0.98] font-medium tracking-[-0.02em]">
-              Can I send <em className="font-normal text-gold">this?</em>
+              Can I send <em className="font-normal text-teal">this?</em>
             </h1>
             <p className="max-w-[42ch] text-lg leading-relaxed text-stone">
               Search or filter the {CATEGORIES.length} kinds of things we send
@@ -45,7 +45,7 @@ export default function WhatWeShipPage() {
           className="mx-auto mt-24 grid max-w-[1360px] gap-10 px-5 md:mt-32 md:px-8 lg:grid-cols-12"
         >
           <div className="lg:col-span-5">
-            <p className="font-mono text-[13px] text-gold">Not allowed</p>
+            <p className="font-mono text-[13px] text-teal">Not allowed</p>
             <h2
               id="cannot-title"
               className="mt-5 font-display text-[clamp(2rem,4vw,3.25rem)] leading-[1.02] font-medium tracking-[-0.02em]"
@@ -59,7 +59,7 @@ export default function WhatWeShipPage() {
                 <li key={item} className="flex items-center gap-4 py-5">
                   <Ban
                     aria-hidden
-                    className="size-5 text-gold"
+                    className="size-5 text-teal"
                     strokeWidth={1.5}
                   />
                   <span className="font-display text-[1.5rem] leading-tight">
@@ -78,7 +78,7 @@ export default function WhatWeShipPage() {
           <CloseBand
             title={
               <>
-                Not sure? <em className="font-normal text-gold">Ask us.</em>
+                Not sure? <em className="font-normal text-teal">Ask us.</em>
               </>
             }
             message="Hello Honnaruti, can I send this item abroad? "

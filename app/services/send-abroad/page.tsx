@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: `Doorstep pickup and packing in Mysore, customs paperwork handled, and delivery by air to ${COUNTRIES} countries.`,
 };
 
-const link = "text-gold underline underline-offset-4";
+const link = "text-teal underline underline-offset-4";
 
 const FAQ = [
   {
@@ -97,7 +97,7 @@ export default function SendAbroadPage() {
           label="Send abroad"
           title={
             <>
-              Send it abroad, <em className="font-normal text-gold">from home.</em>
+              Send it abroad, <em className="font-normal text-teal">from home.</em>
             </>
           }
           lead={`We collect from your door, pack it there, handle the paperwork and fly it to ${COUNTRIES} countries.`}
@@ -109,16 +109,16 @@ export default function SendAbroadPage() {
               <li key={c.id}>
                 <Link
                   href={`/journey#${c.id}`}
-                  className="group grid grid-cols-[3rem_1fr_auto] items-baseline gap-4 py-4 transition-colors hover:text-gold-light"
+                  className="group grid grid-cols-[3rem_1fr_auto] items-baseline gap-4 py-4 transition-colors hover:text-teal-light"
                 >
-                  <span className="font-display text-[1.5rem] leading-none text-gold italic">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="font-display text-[1.5rem] leading-none text-teal italic">{String(i + 1).padStart(2, "0")}</span>
                   <span>
                     <span className="font-display text-[1.375rem] leading-tight">{c.label}</span>
                     <span className="mt-0.5 block text-[15px] text-stone">{c.body}</span>
                   </span>
                   <ArrowRight
                     aria-hidden
-                    className="size-4 text-gold transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none"
+                    className="size-4 text-teal transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none"
                     strokeWidth={1.75}
                   />
                 </Link>
@@ -136,16 +136,16 @@ export default function SendAbroadPage() {
           <ul className="grid gap-4 sm:grid-cols-2">
             {SERVICES.map((sv) => (
               <li key={sv.name} className="rounded-[3px] border border-ivory/10 bg-night-2 p-7">
-                <p className="font-mono text-[13px] text-gold">{sv.name}</p>
+                <p className="font-mono text-[13px] text-teal">{sv.name}</p>
                 <p className="mt-3 font-display text-[clamp(1.75rem,3vw,2.25rem)] leading-tight">{sv.transit}</p>
               </li>
             ))}
           </ul>
-          <h3 className="mt-12 font-mono text-[13px] text-gold">Included with every shipment</h3>
+          <h3 className="mt-12 font-mono text-[13px] text-teal">Included with every shipment</h3>
           <ul className="mt-4 divide-y divide-ivory/10 border-y border-ivory/10">
             {INCLUDED.map((item) => (
               <li key={item} className="flex items-baseline gap-4 py-4">
-                <Check aria-hidden className="size-4 shrink-0 translate-y-0.5 text-gold" strokeWidth={1.75} />
+                <Check aria-hidden className="size-4 shrink-0 translate-y-0.5 text-teal" strokeWidth={1.75} />
                 <span className="text-[17px]">{item}</span>
               </li>
             ))}
@@ -173,7 +173,7 @@ export default function SendAbroadPage() {
                   {f.q}
                   <ChevronDown
                     aria-hidden
-                    className="size-5 shrink-0 text-gold transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none"
+                    className="size-5 shrink-0 text-teal transition-transform duration-300 group-open:rotate-180 motion-reduce:transition-none"
                     strokeWidth={1.5}
                   />
                 </summary>
@@ -186,7 +186,7 @@ export default function SendAbroadPage() {
         <CloseBand
           title={
             <>
-              Ready to send <em className="font-normal text-gold">something?</em>
+              Ready to send <em className="font-normal text-teal">something?</em>
             </>
           }
           cta="Or fill in the quote form"

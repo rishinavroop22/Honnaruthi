@@ -98,3 +98,21 @@ The owner asked for real video, not 3D, to tell the story. Each Journey step pla
 - 3D, map and video always have a text equivalent next to them (a list of destinations, a numbered packing list).
 - Forms: `autocomplete` attributes, errors announced with `aria-live`.
 - Language: `lang="en"`. Kannada (`kn`) is a candidate second language; see the missing-information list.
+
+## Update 2026-12-15: logo colours replace black and gold
+
+The owner asked for the site in the logo's colours only. Tokens keep their roles; values changed:
+
+| Token | Was | Now | Contrast |
+|---|---|---|---|
+| `night` (page) | #0b0b0c | #102b46 (logo navy) | |
+| `night-2` (raised) | #141416 | #163657 | |
+| `night-3` (cards, hover) | #1c1c1f | #1c4066 | |
+| `ivory` (text) | #f3eee4 | #f5f8fb | 13.5:1 on night |
+| `gold` → `teal` (accent) | #c9a45c | #22c3bb (logo teal) | 6.6:1 on night; navy on teal 6.6:1 |
+| `gold-light` → `teal-light` | #e2c98e | #7ee3dc | 9.6:1 on night |
+| `gold-deep` → `teal-deep` | #8c6d2f | #0f7f82 | hairlines only |
+| `stone` (secondary text) | #a39e93 | #a9b8ca | 7.1:1 on night |
+| `danger` | #e08a7a | #f29a8a | 5.8:1 on night-2 |
+
+Earlier mentions of gold in this file now mean teal.

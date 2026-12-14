@@ -4,8 +4,8 @@ import { QUOTE_CTA, whatsappLink } from "@/lib/business";
 import { cn } from "@/lib/utils";
 
 const STYLES = {
-  solid: "bg-gold text-night hover:bg-gold-light",
-  outline: "border border-gold/70 text-gold hover:bg-gold hover:text-night",
+  solid: "bg-teal text-night hover:bg-teal-light",
+  outline: "border border-teal/70 text-teal hover:bg-teal hover:text-night",
 } as const;
 
 /**

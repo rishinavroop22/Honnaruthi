@@ -21,7 +21,7 @@ export default function TrackPage() {
           label="Track your parcel"
           title={
             <>
-              Where is it <em className="font-normal text-gold">now?</em>
+              Where is it <em className="font-normal text-teal">now?</em>
             </>
           }
           lead="Every shipment gets a carrier tracking number, and we send you day-to-day updates as well."
@@ -40,7 +40,7 @@ export default function TrackPage() {
                   href={c.track}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex h-full min-h-40 flex-col justify-between rounded-[3px] border border-ivory/10 bg-night-2 p-6 transition-colors hover:border-gold/60"
+                  className="group flex h-full min-h-40 flex-col justify-between rounded-[3px] border border-ivory/10 bg-night-2 p-6 transition-colors hover:border-teal/60"
                 >
                   <span className="font-mono text-[12px] text-stone">
                     Track with
@@ -51,7 +51,7 @@ export default function TrackPage() {
                     </span>
                     <ArrowUpRight
                       aria-hidden
-                      className="size-5 text-gold transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none"
+                      className="size-5 text-teal transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none"
                       strokeWidth={1.5}
                     />
                   </span>
@@ -71,8 +71,8 @@ export default function TrackPage() {
           title="Day-to-day updates"
           intro="We keep you posted on where your parcel is, from pickup until it reaches the door abroad."
         >
-          <div className="rounded-[3px] border border-gold/30 bg-night-2 p-7 md:p-9">
-            <p className="flex items-center gap-2 font-mono text-[13px] text-gold">
+          <div className="rounded-[3px] border border-teal/30 bg-night-2 p-7 md:p-9">
+            <p className="flex items-center gap-2 font-mono text-[13px] text-teal">
               <MessageCircle aria-hidden className="size-4" strokeWidth={1.5} />{" "}
               Ask us anytime
             </p>
@@ -92,7 +92,7 @@ export default function TrackPage() {
         <CloseBand
           title={
             <>
-              Sending something <em className="font-normal text-gold">new?</em>
+              Sending something <em className="font-normal text-teal">new?</em>
             </>
           }
           cta="How it works"

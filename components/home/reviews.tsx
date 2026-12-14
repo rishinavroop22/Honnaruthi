@@ -16,7 +16,7 @@ function Stars({ n, className }: { n: number; className?: string }) {
           key={i}
           aria-hidden
           strokeWidth={1.5}
-          className={cn("size-3.5", i < n ? "fill-gold text-gold" : "fill-transparent text-ivory/25")}
+          className={cn("size-3.5", i < n ? "fill-teal text-teal" : "fill-transparent text-ivory/25")}
         />
       ))}
     </span>
@@ -39,12 +39,12 @@ export function Reviews() {
       <section aria-labelledby="reviews-title" className="border-t border-ivory/10 bg-night py-24 text-ivory md:py-32">
         <div className="mx-auto grid max-w-[1360px] gap-14 px-5 md:px-8 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-5">
-            <p className="font-mono text-[13px] text-gold">Since {SINCE} · Google reviews</p>
+            <p className="font-mono text-[13px] text-teal">Since {SINCE} · Google reviews</p>
             <h2
               id="reviews-title"
               className="mt-5 max-w-[14ch] font-display text-[clamp(2.25rem,4.8vw,4rem)] leading-[1] font-medium tracking-[-0.02em]"
             >
-              Packed with care, <em className="font-normal text-gold">in their words.</em>
+              Packed with care, <em className="font-normal text-teal">in their words.</em>
             </h2>
             <p className="mt-6 max-w-[44ch] text-lg leading-relaxed text-stone">
               What customers wrote on Google once their parcels arrived. Long reviews are shortened where you see “…”;
@@ -63,11 +63,11 @@ export function Reviews() {
             viewport={{ once: true, amount: 0.4 }}
             transition={{ duration: 0.9, ease }}
           >
-            <Quote aria-hidden strokeWidth={1} className="size-12 -translate-x-1 text-gold/60 md:size-14" />
+            <Quote aria-hidden strokeWidth={1} className="size-12 -translate-x-1 text-teal/60 md:size-14" />
             <blockquote className="mt-5 font-display text-[clamp(1.5rem,2.6vw,2.25rem)] leading-[1.25] text-ivory">
               {FEATURED.quote}
             </blockquote>
-            <div className="mt-8 border-t border-gold/25 pt-5">
+            <div className="mt-8 border-t border-teal/25 pt-5">
               <Stars n={FEATURED.stars} className="mb-3" />
               <Byline r={FEATURED} />
             </div>
@@ -84,7 +84,7 @@ export function Reviews() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.7, ease, delay: (i % 3) * 0.08 }}
             >
-              <figure className="rounded-[3px] border border-ivory/10 bg-night-2 p-6 transition-colors duration-300 hover:border-gold/40 md:p-7">
+              <figure className="rounded-[3px] border border-ivory/10 bg-night-2 p-6 transition-colors duration-300 hover:border-teal/40 md:p-7">
                 <Stars n={r.stars} />
                 <blockquote className="mt-4 text-[15px] leading-relaxed text-ivory/85">“{r.quote}”</blockquote>
                 <div className="mt-6 border-t border-ivory/10 pt-4">
@@ -97,7 +97,7 @@ export function Reviews() {
 
         <p className="mx-auto mt-6 max-w-[1360px] px-5 font-mono text-[12px] text-stone/80 md:px-8">
           From Google reviews of International Courier and Cargo, Mysore.{" "}
-          <a href={ADDRESS.maps} target="_blank" rel="noopener noreferrer" className="text-gold underline-offset-4 hover:underline">
+          <a href={ADDRESS.maps} target="_blank" rel="noopener noreferrer" className="text-teal underline-offset-4 hover:underline">
             See all reviews on Google
           </a>
         </p>

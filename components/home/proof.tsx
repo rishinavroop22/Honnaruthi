@@ -12,16 +12,16 @@ export function Proof() {
     >
       <div className="mx-auto grid max-w-[1360px] gap-14 px-5 md:px-8 lg:grid-cols-12 lg:gap-10">
         <div className="lg:sticky lg:top-28 lg:col-span-5 lg:self-start">
-          <p className="font-mono text-[13px] text-gold">Where parcels go</p>
+          <p className="font-mono text-[13px] text-teal">Where parcels go</p>
           <h2
             id="proof-title"
             className="mt-5 max-w-[14ch] font-display text-[clamp(2.25rem,4.8vw,4rem)] leading-[1] font-medium tracking-[-0.02em]"
           >
             {COUNTRIES.replace("+", "")}
-            <span className="font-sans font-light text-gold">
+            <span className="font-sans font-light text-teal">
               +
             </span> countries,{" "}
-            <em className="font-normal text-gold">by air.</em>
+            <em className="font-normal text-teal">by air.</em>
           </h2>
           <p className="mt-6 max-w-[40ch] text-lg leading-relaxed text-stone">
             From our Mysore office to the recipient’s doorstep abroad. These are
@@ -49,7 +49,7 @@ export function Proof() {
           </p>
           <Link
             href="/global"
-            className="group mt-6 inline-flex items-center gap-1.5 font-medium text-gold transition-colors hover:text-gold-light"
+            className="group mt-6 inline-flex items-center gap-1.5 font-medium text-teal transition-colors hover:text-teal-light"
           >
             Where we ship
             <ArrowRight

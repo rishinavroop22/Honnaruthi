@@ -101,13 +101,13 @@ export function ChapterFilm({
 
       {/* Grade and frame */}
       <span aria-hidden className="pointer-events-none absolute inset-0 bg-gradient-to-t from-night/75 via-night/5 to-night/20" />
-      <span aria-hidden className="pointer-events-none absolute inset-0 rounded-[3px] ring-1 ring-gold/25 ring-inset" />
+      <span aria-hidden className="pointer-events-none absolute inset-0 rounded-[3px] ring-1 ring-teal/25 ring-inset" />
 
       <button
         type="button"
         onClick={toggle}
         aria-label={playing ? `Pause ${label} video` : `Play ${label} video`}
-        className="absolute right-3 bottom-3 flex size-9 items-center justify-center rounded-full border border-ivory/30 bg-night/60 text-ivory backdrop-blur-sm transition-colors hover:border-gold hover:text-gold md:right-4 md:bottom-4"
+        className="absolute right-3 bottom-3 flex size-9 items-center justify-center rounded-full border border-ivory/30 bg-night/60 text-ivory backdrop-blur-sm transition-colors hover:border-teal hover:text-teal md:right-4 md:bottom-4"
       >
         {playing ? <Pause className="size-3.5" strokeWidth={1.75} /> : <Play className="size-3.5 translate-x-px" strokeWidth={1.75} />}
       </button>

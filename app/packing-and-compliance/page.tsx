@@ -26,7 +26,7 @@ export default function PackingPage() {
           label="Packing & compliance"
           title={
             <>
-              Packed to arrive <em className="font-normal text-gold">the way it left.</em>
+              Packed to arrive <em className="font-normal text-teal">the way it left.</em>
             </>
           }
           lead="How parcels are packed, what can’t be sent, and which documents you’ll need, so nothing surprises you."
@@ -34,7 +34,7 @@ export default function PackingPage() {
 
         <Band id="packing" label="Packing" title="Bubble wrap, strong boxes, at your door">
           <p className="max-w-[56ch] text-lg leading-relaxed text-ivory/85">{PACKING}</p>
-          <h3 className="mt-12 font-mono text-[13px] text-gold">What customers see at pickup</h3>
+          <h3 className="mt-12 font-mono text-[13px] text-teal">What customers see at pickup</h3>
           <ul className="mt-4 flex flex-col gap-6">
             {AT_PICKUP.map((p) => (
               <li key={p.title}>
@@ -49,7 +49,7 @@ export default function PackingPage() {
           <ul className="grid gap-x-8 sm:grid-cols-2">
             {NOT_ALLOWED.map((item) => (
               <li key={item} className="flex items-center gap-4 border-b border-ivory/10 py-5">
-                <Ban aria-hidden className="size-5 shrink-0 text-gold" strokeWidth={1.5} />
+                <Ban aria-hidden className="size-5 shrink-0 text-teal" strokeWidth={1.5} />
                 <span className="font-display text-[1.5rem] leading-tight">{item}</span>
               </li>
             ))}
@@ -64,7 +64,7 @@ export default function PackingPage() {
             {DOCUMENTS.map((d) => (
               <li key={d.what} className="grid gap-2 py-5 sm:grid-cols-[12rem_1fr] sm:gap-6">
                 <span className="flex items-center gap-3 font-display text-[1.5rem] leading-tight">
-                  <FileText aria-hidden className="size-5 shrink-0 text-gold" strokeWidth={1.5} />
+                  <FileText aria-hidden className="size-5 shrink-0 text-teal" strokeWidth={1.5} />
                   {d.what}
                 </span>
                 <span className="text-[17px] leading-relaxed text-ivory/80">{d.need}</span>
@@ -76,7 +76,7 @@ export default function PackingPage() {
 
         <Band id="cover" label="Cover" title="Insurance">
           <div className="rounded-[3px] border border-ivory/10 bg-night-2 p-7">
-            <p className="flex items-center gap-2 font-mono text-[13px] text-gold">
+            <p className="flex items-center gap-2 font-mono text-[13px] text-teal">
               <ShieldCheck aria-hidden className="size-4" strokeWidth={1.5} /> Available on request
             </p>
             <p className="mt-3 max-w-[52ch] text-[17px] leading-relaxed text-ivory/85">
@@ -101,7 +101,7 @@ export default function PackingPage() {
         <CloseBand
           title={
             <>
-              Ask about <em className="font-normal text-gold">your item.</em>
+              Ask about <em className="font-normal text-teal">your item.</em>
             </>
           }
           message="Hello Honnaruti, can I send this item abroad? "

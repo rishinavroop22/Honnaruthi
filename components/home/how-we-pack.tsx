@@ -20,19 +20,19 @@ export function HowWePack() {
           />
         </div>
         <div className="lg:col-span-5 lg:col-start-8">
-          <p className="font-mono text-[13px] text-gold">How we pack</p>
+          <p className="font-mono text-[13px] text-teal">How we pack</p>
           <h2
             id="pack-title"
             className="mt-5 font-display text-[clamp(2.25rem,4.4vw,3.75rem)] leading-[1] font-medium tracking-[-0.02em]"
           >
             Bubble wrap, strong boxes,{" "}
-            <em className="font-normal text-gold">at your door.</em>
+            <em className="font-normal text-teal">at your door.</em>
           </h2>
           <p className="mt-6 max-w-[48ch] text-lg leading-relaxed text-ivory/75">
             {PACKING}
           </p>
 
-          <h3 className="mt-10 font-mono text-[13px] text-gold">
+          <h3 className="mt-10 font-mono text-[13px] text-teal">
             With every shipment
           </h3>
           <ul className="mt-3 divide-y divide-ivory/10 border-y border-ivory/10">
@@ -43,7 +43,7 @@ export function HowWePack() {
               >
                 <Check
                   aria-hidden
-                  className="size-4 shrink-0 translate-y-0.5 text-gold"
+                  className="size-4 shrink-0 translate-y-0.5 text-teal"
                   strokeWidth={1.75}
                 />
                 {item}
@@ -56,7 +56,7 @@ export function HowWePack() {
           <div className="mt-8 flex flex-wrap gap-x-8 gap-y-4">
             <Link
               href="/packing-and-compliance"
-              className="group inline-flex items-center gap-1.5 font-medium text-gold transition-colors hover:text-gold-light"
+              className="group inline-flex items-center gap-1.5 font-medium text-teal transition-colors hover:text-teal-light"
             >
               Packing &amp; what’s not allowed
               <ArrowRight
@@ -67,7 +67,7 @@ export function HowWePack() {
             </Link>
             <Link
               href="/track"
-              className="group inline-flex items-center gap-1.5 font-medium text-gold transition-colors hover:text-gold-light"
+              className="group inline-flex items-center gap-1.5 font-medium text-teal transition-colors hover:text-teal-light"
             >
               Track your parcel
               <ArrowRight

@@ -18,10 +18,10 @@ export default function QuotePage() {
         <SiteHeader current="/quote" />
         <div className="mx-auto grid max-w-[1360px] gap-14 px-5 pt-14 pb-24 md:px-8 md:pt-20 md:pb-32 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-5">
-            <p className="font-mono text-[13px] text-gold">Get a quote</p>
+            <p className="font-mono text-[13px] text-teal">Get a quote</p>
             <h1 className="mt-5 max-w-[12ch] font-display text-[clamp(2.75rem,6vw,5rem)] leading-[0.98] font-medium tracking-[-0.02em]">
               What’s going, and{" "}
-              <em className="font-normal text-gold">where?</em>
+              <em className="font-normal text-teal">where?</em>
             </h1>
             <p className="mt-6 max-w-[40ch] text-lg leading-relaxed text-stone">
               Four short steps, then it opens WhatsApp with your request filled in. A rough weight is fine, and quotes are free.

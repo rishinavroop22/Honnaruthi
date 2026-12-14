@@ -5,7 +5,7 @@ import { MobileMenu } from "@/components/site-nav";
 import { NAV } from "@/lib/nav";
 import { cn } from "@/lib/utils";
 
-/** Site header, for the black-and-gold site. */
+/** Site header, for the navy-and-teal site. */
 export function SiteHeader({ current, className }: { current?: string; className?: string }) {
   return (
     <header className={cn("z-20", className)}>
@@ -20,7 +20,7 @@ export function SiteHeader({ current, className }: { current?: string; className
               key={item.href}
               href={item.href}
               aria-current={current === item.href ? "page" : undefined}
-              className="text-ivory/70 transition-colors hover:text-ivory aria-[current=page]:text-gold"
+              className="text-ivory/70 transition-colors hover:text-ivory aria-[current=page]:text-teal"
             >
               {item.label}
             </Link>

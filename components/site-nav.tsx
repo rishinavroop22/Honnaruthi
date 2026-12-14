@@ -47,7 +47,7 @@ export function MobileMenu({ current }: { current?: string }) {
         aria-expanded={open}
         aria-controls="mobile-menu"
         aria-label="Open menu"
-        className="flex size-11 items-center justify-center rounded-full border border-ivory/20 text-ivory transition-colors hover:border-gold hover:text-gold lg:hidden"
+        className="flex size-11 items-center justify-center rounded-full border border-ivory/20 text-ivory transition-colors hover:border-teal hover:text-teal lg:hidden"
       >
         <Menu className="size-[18px]" strokeWidth={1.5} />
       </button>
@@ -74,7 +74,7 @@ export function MobileMenu({ current }: { current?: string }) {
                     type="button"
                     onClick={() => setOpen(false)}
                     aria-label="Close menu"
-                    className="flex size-11 items-center justify-center rounded-full border border-ivory/20 transition-colors hover:border-gold hover:text-gold"
+                    className="flex size-11 items-center justify-center rounded-full border border-ivory/20 transition-colors hover:border-teal hover:text-teal"
                   >
                     <X className="size-[18px]" strokeWidth={1.5} />
                   </button>
@@ -98,7 +98,7 @@ export function MobileMenu({ current }: { current?: string }) {
                           href={n.href}
                           onClick={() => setOpen(false)}
                           aria-current={current === n.href ? "page" : undefined}
-                          className="block py-4 font-display text-[2rem] leading-tight font-medium transition-colors hover:text-gold aria-[current=page]:text-gold"
+                          className="block py-4 font-display text-[2rem] leading-tight font-medium transition-colors hover:text-teal aria-[current=page]:text-teal"
                         >
                           {n.label}
                         </Link>
@@ -113,7 +113,7 @@ export function MobileMenu({ current }: { current?: string }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setOpen(false)}
-                    className="inline-flex h-13 items-center justify-center gap-2.5 rounded-[2px] bg-gold font-medium text-night transition-colors hover:bg-gold-light"
+                    className="inline-flex h-13 items-center justify-center gap-2.5 rounded-[2px] bg-teal font-medium text-night transition-colors hover:bg-teal-light"
                   >
                     <MessageCircle aria-hidden className="size-[18px]" strokeWidth={1.75} />
                     {QUOTE_CTA}
@@ -123,11 +123,11 @@ export function MobileMenu({ current }: { current?: string }) {
                       <a
                         key={p.href}
                         href={p.href}
-                        className="inline-flex items-center gap-2 font-mono text-[15px] hover:text-gold"
+                        className="inline-flex items-center gap-2 font-mono text-[15px] hover:text-teal"
                       >
                         <Phone
                           aria-hidden
-                          className="size-3.5 text-gold"
+                          className="size-3.5 text-teal"
                           strokeWidth={1.5}
                         />
                         {p.display}

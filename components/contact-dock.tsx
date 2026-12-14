@@ -58,7 +58,7 @@ export function ContactDock() {
               {open && (
                 <motion.div
                   id="contact-dock"
-                  className="w-[min(18rem,calc(100vw-2rem))] rounded-[3px] border border-gold/30 bg-night-2 p-5 text-ivory shadow-[0_20px_60px_-20px_rgb(0_0_0/0.8)]"
+                  className="w-[min(18rem,calc(100vw-2rem))] rounded-[3px] border border-teal/30 bg-night-2 p-5 text-ivory shadow-[0_20px_60px_-20px_rgb(0_0_0/0.8)]"
                   initial={{ opacity: 0, y: 8, scale: 0.98 }}
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, y: 8, scale: 0.98 }}
@@ -70,22 +70,22 @@ export function ContactDock() {
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setOpen(false)}
-                    className="flex h-12 items-center justify-center gap-2 rounded-[2px] bg-gold font-medium text-night hover:bg-gold-light"
+                    className="flex h-12 items-center justify-center gap-2 rounded-[2px] bg-teal font-medium text-night hover:bg-teal-light"
                   >
                     <MessageCircle aria-hidden className="size-[18px]" strokeWidth={1.75} />
                     Free quote on WhatsApp
                   </a>
-                  <p className="mt-5 font-mono text-[12px] text-gold">Or call</p>
+                  <p className="mt-5 font-mono text-[12px] text-teal">Or call</p>
                   <ul className="mt-3 flex flex-col gap-1">
                     {PHONES.map((p) => (
                       <li key={p.href}>
                         <a
                           href={p.href}
-                          className="flex h-11 items-center gap-2.5 font-mono text-[17px] hover:text-gold"
+                          className="flex h-11 items-center gap-2.5 font-mono text-[17px] hover:text-teal"
                         >
                           <Phone
                             aria-hidden
-                            className="size-4 text-gold"
+                            className="size-4 text-teal"
                             strokeWidth={1.5}
                           />
                           {p.display}
@@ -104,7 +104,7 @@ export function ContactDock() {
               aria-expanded={open}
               aria-controls="contact-dock"
               aria-label={open ? "Close contact options" : "Contact Honnaruti on WhatsApp or by phone"}
-              className="flex size-14 items-center justify-center rounded-full bg-gold text-night shadow-[0_12px_32px_-12px_rgb(0_0_0/0.9)] transition-colors hover:bg-gold-light"
+              className="flex size-14 items-center justify-center rounded-full bg-teal text-night shadow-[0_12px_32px_-12px_rgb(0_0_0/0.9)] transition-colors hover:bg-teal-light"
             >
               {open ? (
                 <X className="size-5" strokeWidth={1.75} />
